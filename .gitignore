@@ -1,0 +1,69 @@
+############################
+# Flutter / Android / iOS #
+############################
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+pubspec.lock
+
+# Symbolication and obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+gradle-wrapper.jar
+/.gradle
+/captures/
+gradlew
+gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Keys (never upload!)
+key.properties
+**/*.keystore
+**/*.jks
+
+############################
+# Node.js / Backend        #
+############################
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+############################
+# Editor / Misc            #
+############################
+
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / VSCode
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+

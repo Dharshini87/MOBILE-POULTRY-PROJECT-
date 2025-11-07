@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "872101901080",
+    "firebase_url": "https://poultry-tracking-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "poultry-tracking",
+    "storage_bucket": "poultry-tracking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872101901080:android:1b94cf12cde6b0f797a46d",
+        "android_client_info": {
+          "package_name": "com.example.frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbpopBlh-CeiOURdPmXDDibbJosYHxNv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872101901080:android:60bd11c62b10138097a46d",
+        "android_client_info": {
+          "package_name": "com.example.frontend_clean"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbpopBlh-CeiOURdPmXDDibbJosYHxNv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872101901080:android:6611bedd66ff96c797a46d",
+        "android_client_info": {
+          "package_name": "com.example.poultry_tracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbpopBlh-CeiOURdPmXDDibbJosYHxNv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
