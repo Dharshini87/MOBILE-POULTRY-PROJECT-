@@ -66,4 +66,7 @@ migrate_working_dir/
 *.iws
 .idea/
 .vscode/
+serviceAccountKey.json
+backend/serviceAccountKey.json
+
 
